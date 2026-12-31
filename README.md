@@ -10,7 +10,7 @@ Syntax is shown if you run the binary without switches.<p>
 <li>NXTPQE
 <li>ESPIP_BAS
 <li>QLTransfer
-<li>QL Conio 1.0 lib
+<li>QLConio_1.0_Lib_Developer
 <li>QXLtool (python)
 <li>QLRepair (python)
 <li>MDVtool (python)  
